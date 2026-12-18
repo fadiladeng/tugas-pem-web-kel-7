@@ -2,7 +2,7 @@
   <div class="row">
     <div class="col-12">
       <dl>
-        <dt>Ruang Literasi PAUD</dt>
+        <dt>Ruang rasi PAUD</dt>
         <dd>RUANG PAUD LITERASI adalah toko daring di Shopee yang berfokus pada penyediaan buku anak, media pembelajaran, dan perlengkapan literasi untuk jenjang PAUD, TK, dan RA.
 <dd>​Ringkasan Profil Toko</dd>
 <dd>​Platform: Shopee Indonesia (ruangpaudliterasi99)</dd>
