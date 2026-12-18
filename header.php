@@ -9,24 +9,17 @@
           </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img class="d-block w-100" src="image/1.jpg" alt="Carousel image"/>
+              <img class="d-block w-100" src="image/t1.jpeg" alt="Carousel image"/>
               <div class="carousel-caption d-none d-md-block">
-                <h5>First Thumbnail label</h5>
-                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
-              </div>
             </div>
             <div class="carousel-item ">
               <img class="d-block w-100" src="image/2.jpg" alt="Carousel image"/>
               <div class="carousel-caption d-none d-md-block">
-                <h5>Second Thumbnail label</h5>
-                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
               </div>
             </div>
             <div class="carousel-item ">
               <img class="d-block w-100" src="image/3.jpg" alt="Carousel image"/>
               <div class="carousel-caption d-none d-md-block">
-                <h5>Third Thumbnail label</h5>
-                <p>Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec id elit non mi porta gravida at eget metus. Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
               </div>
             </div>
           </div>
